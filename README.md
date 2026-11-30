@@ -87,7 +87,7 @@ Full detail is in [AI use governance](governance/ai-use-governance.md).
 | Starting point for each application | Rewrite from scratch | Start from a verified master resume and fixed workflow |
 | Career direction | Unclear, mostly based on advice | Based on the career histories of 186 professionals across two studies |
 | Profile | Positioned as IT support | Positioned around licensing, governance and compliance (independent review 6.5 to 7.5 out of 10) |
-| Network | Mostly former colleagues | Targeted practitioners and specialist recruiters in four role areas |
+| Network | Built without a clear target focus | Targeted practitioners and specialist recruiters in four role areas |
 
 ### Time saved
 
@@ -231,7 +231,7 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 | 지원서 시작점 | 매번 처음부터 다시 작성 | 검증된 마스터 이력서와 정해진 워크플로에서 시작 |
 | 커리어 방향 | 불분명, 주로 주변 조언에 의존 | 두 차례 조사로 186명의 실제 경력을 근거로 설정 |
 | 프로필 | IT 지원 중심 | 라이선스·거버넌스·컴플라이언스 중심 (독립 검토 점수 6.5 → 7.5) |
-| 네트워크 | 주로 이전 직장 동료 | 네 직무 분야의 실무자와 전문 리크루터 |
+| 네트워크 | 목표 없이 형성된 네트워크 | 네 직무 분야의 실무자와 전문 리크루터 |
 
 #### 시간을 얼마나 줄였나
 
