@@ -62,7 +62,7 @@ Throughout the project I kept checking three things:
 
 - **Accuracy:** every claim in my resume and profile matches what I actually did. AI drafts that overstated my role were corrected.
 - **Consistency:** dates do not conflict, concurrent activities are labelled, and gaps are explained.
-- **Direction:** every change and every application is checked against the target career path (SAM/ITAM, then IT governance, then AI governance) before work starts.
+- **Direction:** every change and every application is checked against the target role families (SAM/ITAM, Service Management, IT governance and IT GRC) before work starts.
 
 Details are in [Repositioning process](progress/profile-repositioning.md).
 
@@ -103,8 +103,7 @@ A lot, and it was essential. Over the course of the project I corrected AI outpu
 
 1. **Lead with Service Management and Software Asset Management.** Service Management has the strongest link to my service desk background. SAM matches my licensing, audit and procurement experience.
 2. **Treat IT Governance and IT GRC as the next step, not the first.** These roles are typically reached later, and usually after consulting or operations roles.
-3. **Keep AI governance as the long-term goal.** Governing my own use of AI in this project is a first, practical step towards it.
-4. **Consider a service desk role only where an internal path is verified.**
+3. **Consider a service desk role only where an internal path is verified.**
 
 ### What I learned
 
@@ -206,7 +205,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 
 - **정확성:** 이력서와 프로필의 모든 내용이 실제로 한 일과 일치하는지. 제 역할을 과장한 AI 초안은 수정했습니다.
 - **일관성:** 날짜가 충돌하지 않는지, 동시에 한 활동은 표시했는지, 공백은 설명했는지.
-- **방향성:** 모든 수정과 지원이 목표 커리어 경로(SAM/ITAM → IT 거버넌스 → AI 거버넌스)에 맞는지 작업 전에 확인.
+- **방향성:** 모든 수정과 지원이 목표 직무군(SAM/ITAM, 서비스 매니지먼트, IT 거버넌스, IT GRC)에 맞는지 작업 전에 확인.
 
 자세한 내용은 [재구성 과정](progress/profile-repositioning.md#한국어)에 있습니다.
 
@@ -247,8 +246,7 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 
 1. **서비스 매니지먼트와 소프트웨어 자산 관리를 앞세웁니다.** 서비스 매니지먼트는 제 서비스데스크 경력과 가장 강하게 연결되고, SAM은 라이선스·감사·구매 경험과 맞습니다.
 2. **IT 거버넌스와 IT GRC는 첫 단계가 아니라 다음 단계로 봅니다.** 이 직무들은 보통 더 늦게, 컨설팅이나 운영 직무를 거쳐 도달합니다.
-3. **AI 거버넌스는 장기 목표로 둡니다.** 이 프로젝트에서 제 AI 사용을 직접 통제해 본 것이 그 첫 실천입니다.
-4. **서비스데스크 직무는 내부 이동 경로가 확인된 경우에만 고려합니다.**
+3. **서비스데스크 직무는 내부 이동 경로가 확인된 경우에만 고려합니다.**
 
 #### 배운 점
 

@@ -2,7 +2,7 @@
 
 **[English](#) | [한국어](#한국어)**
 
-This project used an AI assistant (Claude) for research, analysis and drafting. Because my target roles include IT governance and AI governance, I treated my own use of AI as something to govern rather than simply use.
+This project used an AI assistant (Claude) for research, analysis and drafting. Because my target roles are in governance and compliance, I treated my own use of AI as something to govern rather than simply use.
 
 ## Roles and accountability
 
@@ -54,7 +54,7 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 
 # AI 사용 거버넌스
 
-이 프로젝트에서는 리서치, 분석, 초안 작성에 AI 어시스턴트(Claude)를 사용했습니다. 목표 직무에 IT 거버넌스와 AI 거버넌스가 포함되기 때문에, 제 AI 사용 자체를 그냥 쓰는 대상이 아니라 통제해야 할 대상으로 다뤘습니다.
+이 프로젝트에서는 리서치, 분석, 초안 작성에 AI 어시스턴트(Claude)를 사용했습니다. 목표 직무가 거버넌스·컴플라이언스 분야이기 때문에, 제 AI 사용 자체를 그냥 쓰는 대상이 아니라 통제해야 할 대상으로 다뤘습니다.
 
 ### 역할과 책임
 

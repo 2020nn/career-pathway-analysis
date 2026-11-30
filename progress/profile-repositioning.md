@@ -46,7 +46,7 @@ The master resume is not written once. It is updated continuously as the project
 - Concurrent activities are labelled clearly, for example a business run alongside employment.
 - Each gap is explained (relocation and study).
 
-**3. Direction: aligned with the target path.** Every change and every job application was checked against the career path (SAM/ITAM, then IT governance, then AI governance) and the salary threshold. For each job description, a fit check rates the contribution to that path as high, medium or low before any drafting starts.
+**3. Direction: aligned with the target path.** Every change and every job application was checked against the target role families (SAM/ITAM, Service Management, IT governance and IT GRC) and the salary threshold. For each job description, a fit check rates the contribution to those role families as high, medium or low before any drafting starts.
 
 **4. Rules applied every time.**
 - Job titles only, with no classification grades.
@@ -110,7 +110,7 @@ The master resume is not written once. It is updated continuously as the project
 - 동시에 한 활동은 명확히 표시했습니다(예: 직장과 병행한 사업).
 - 공백 기간마다 이유를 밝혔습니다(이주와 학업).
 
-**3. 방향성: 목표 경로와 맞는지.** 모든 수정과 지원을 커리어 경로(SAM/ITAM → IT 거버넌스 → AI 거버넌스)와 연봉 기준에 비춰 확인했습니다. 채용공고마다 초안 작성 전에 적합성 점검에서 경로 기여도를 높음·보통·낮음으로 판단합니다.
+**3. 방향성: 목표 경로와 맞는지.** 모든 수정과 지원을 목표 직무군(SAM/ITAM, 서비스 매니지먼트, IT 거버넌스, IT GRC)과 연봉 기준에 비춰 확인했습니다. 채용공고마다 초안 작성 전에 적합성 점검에서 목표 직무 기여도를 높음·보통·낮음으로 판단합니다.
 
 **4. 매번 적용한 규칙.**
 - 직함만 쓰고 직급 등급은 쓰지 않습니다.
