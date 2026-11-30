@@ -77,6 +77,41 @@ AI (Claude) was used as a research and drafting assistant. Every decision in thi
 
 Full detail is in [AI use governance](governance/ai-use-governance.md).
 
+## Conclusion and reflection
+
+### What improved
+
+| | Before | After |
+|---|---|---|
+| Approach | Apply widely with a general IT support resume | Apply to role families supported by evidence |
+| Starting point for each application | Rewrite from scratch | Start from a verified master resume and fixed workflow |
+| Career direction | Unclear, mostly based on advice | Based on the career histories of 186 professionals across two studies |
+| Profile | Positioned as IT support | Positioned around licensing, governance and compliance (independent review 6.5 to 7.5 out of 10) |
+| Network | Mostly former colleagues | Targeted practitioners and specialist recruiters in four role areas |
+
+### Time saved
+
+- **Research:** reviewing 120 career histories by hand would take several days. With AI assistance, collection and analysis took around an hour of working time, plus my review of the results.
+- **Applications:** each application now starts from checked content and a fixed six-step workflow, instead of a blank page. I will measure the actual time per application and screening rate from December and add them to [metrics](progress/metrics.md).
+- **Avoided cost:** the bigger saving is time *not* spent on a route the data does not support. A service desk role taken as a stepping stone could have cost years with no guarantee of an internal move.
+
+### How much human verification was needed
+
+A lot, and it was essential. Over the course of the project I corrected AI output more than ten times, for example where a draft overstated my role, used the wrong wording for an audit task, or treated an assumption as fact. I also set every targeting and exclusion rule myself and approved every external action. **AI made the work faster. It did not make it trustworthy on its own. The verification steps did.**
+
+### Where I am heading
+
+1. **Lead with Service Management and Software Asset Management.** Service Management has the strongest link to my service desk background. SAM matches my licensing, audit and procurement experience.
+2. **Treat IT Governance and IT GRC as the next step, not the first.** These roles are typically reached later, and usually after consulting or operations roles.
+3. **Keep AI governance as the long-term goal.** Governing my own use of AI in this project is a first, practical step towards it.
+4. **Consider a service desk role only where an internal path is verified.**
+
+### What I learned
+
+- Popular advice is worth testing. "Join the service desk and move internally" sounded reasonable, but the data showed it to be uncommon and slow.
+- Iterating on the method mattered. The second study answered questions the first could not, and one of its findings changed my priority roles.
+- The most useful controls were simple: one source of truth, a step that argues against the draft, and a human decision before every external action.
+
 ## Limitations
 
 - The samples are small (66 and 120 profiles) and drawn from LinkedIn search results, which favour more visible profiles.
@@ -185,6 +220,41 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 - **정직성 원칙:** AI 초안은 검증된 마스터 이력서에 있는 경력만 사용합니다. 지어내거나 부풀리지 않습니다.
 
 자세한 내용은 [AI 사용 거버넌스](governance/ai-use-governance.md#한국어)에 있습니다.
+
+### 결론과 회고
+
+#### 무엇이 개선됐나
+
+| | 이전 | 이후 |
+|---|---|---|
+| 접근 방식 | 일반 IT 지원 이력서로 폭넓게 지원 | 근거가 있는 직무군에만 지원 |
+| 지원서 시작점 | 매번 처음부터 다시 작성 | 검증된 마스터 이력서와 정해진 워크플로에서 시작 |
+| 커리어 방향 | 불분명, 주로 주변 조언에 의존 | 두 차례 조사로 186명의 실제 경력을 근거로 설정 |
+| 프로필 | IT 지원 중심 | 라이선스·거버넌스·컴플라이언스 중심 (독립 검토 점수 6.5 → 7.5) |
+| 네트워크 | 주로 이전 직장 동료 | 네 직무 분야의 실무자와 전문 리크루터 |
+
+#### 시간을 얼마나 줄였나
+
+- **리서치:** 120명의 경력을 직접 하나하나 보려면 며칠이 걸립니다. AI의 도움으로 수집과 분석은 약 한 시간 정도 걸렸고, 결과 검토는 제가 직접 했습니다.
+- **지원서:** 이제 빈 페이지가 아니라 검증된 내용과 정해진 6단계 워크플로에서 시작합니다. 12월부터 지원서 한 건당 실제 시간과 서류 통과율을 측정해 [지표](progress/metrics.md#한국어)에 추가할 예정입니다.
+- **피한 비용:** 더 큰 절약은 데이터가 뒷받침하지 않는 길에 시간을 쓰지 않게 된 것입니다. 디딤돌로 서비스데스크에 들어갔다면, 내부 이동이 보장되지 않은 채 몇 년을 쓸 수도 있었습니다.
+
+#### 사람의 검증은 얼마나 필요했나
+
+많이 필요했고, 꼭 필요했습니다. 프로젝트 동안 AI 결과물을 열 번 넘게 직접 고쳤습니다. 초안이 제 역할을 과장했을 때, 감사 업무를 잘못된 표현으로 썼을 때, 추측을 사실처럼 썼을 때 등입니다. 대상 기준과 제외 기준도 모두 제가 정했고, 모든 외부 행동은 제가 승인했습니다. **AI는 일을 빠르게 해줬지만, 그것만으로 결과를 믿을 수 있게 되지는 않았습니다. 믿을 수 있게 만든 것은 검증 단계였습니다.**
+
+#### 앞으로 갈 방향
+
+1. **서비스 매니지먼트와 소프트웨어 자산 관리를 앞세웁니다.** 서비스 매니지먼트는 제 서비스데스크 경력과 가장 강하게 연결되고, SAM은 라이선스·감사·구매 경험과 맞습니다.
+2. **IT 거버넌스와 IT GRC는 첫 단계가 아니라 다음 단계로 봅니다.** 이 직무들은 보통 더 늦게, 컨설팅이나 운영 직무를 거쳐 도달합니다.
+3. **AI 거버넌스는 장기 목표로 둡니다.** 이 프로젝트에서 제 AI 사용을 직접 통제해 본 것이 그 첫 실천입니다.
+4. **서비스데스크 직무는 내부 이동 경로가 확인된 경우에만 고려합니다.**
+
+#### 배운 점
+
+- 널리 알려진 조언도 검증할 가치가 있습니다. "서비스데스크로 들어가서 내부 이동하라"는 그럴듯했지만, 데이터로 보면 드물고 오래 걸리는 길이었습니다.
+- 방법을 개선해 나가는 것이 중요했습니다. 2차 조사는 1차 조사가 답하지 못한 질문에 답했고, 그 결과 하나가 제 우선 지원 직무를 바꿨습니다.
+- 가장 유용한 통제는 단순한 것들이었습니다. 하나의 기준 자료, 초안에 반박하는 단계, 그리고 모든 외부 행동 전의 사람의 결정입니다.
 
 ### 한계
 
