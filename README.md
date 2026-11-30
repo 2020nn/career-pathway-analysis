@@ -262,6 +262,26 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 - 직함 키워드로 분류했기 때문에 일부 경력은 "기타"로 분류됐습니다.
 - 결과는 사람들이 걸어온 경로를 보여줄 뿐, 개인의 결과를 예측하지는 않습니다.
 
+### 레포 구성
+
+```
+README.md                     프로젝트 소개 (이 문서)
+findings/
+  career-pathways.md          경력 경로 분석 (66명, 120명)
+  method-iterations.md        1차 조사에서 2차 조사로의 개선 과정
+  application-outcome-model.md  지원 결과 시뮬레이션
+  desk-research.md            실무자·공공부문 자료 조사
+decisions/
+  001-direct-step-up.md       의사결정 기록
+governance/
+  ai-use-governance.md        통제, 데이터 처리, 리스크 관리표
+workflow/
+  application-workflow.md     AI 활용 6단계 지원서 워크플로
+progress/
+  metrics.md                  네트워킹·프로필 지표 추이
+  profile-repositioning.md    이력서·LinkedIn 재구성 전후 비교와 검증
+```
+
 ---
 
 *작성자: Scarlett (김민주). 영어·한국어 이중언어. 피드백과 대화는 LinkedIn으로 언제든 환영합니다.*
