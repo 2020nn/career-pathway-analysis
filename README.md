@@ -29,7 +29,7 @@ I was given a common piece of advice: *join a large organisation in a service de
 |---|---|---|
 | 1. Market research | Reviewed role requirements and modelled application outcomes (10,000-run simulation) | [Application outcome model](findings/application-outcome-model.md) |
 | 2. Desk research | Reviewed practitioner blogs, forums and public sector career frameworks | [Desk research summary](findings/desk-research.md) |
-| 3. Career pathway analysis | Analysed the career histories of 120 professionals in Sydney, Brisbane and Melbourne (30 per target role) | [Career pathway findings](findings/career-pathways.md) |
+| 3. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role) | [Career pathway findings](findings/career-pathways.md) |
 | 4. Decision | Compared "service desk then internal move" against "direct step-up" using the evidence | [Decision record](decisions/001-direct-step-up.md) |
 | 5. Execution | Rebuilt my resume and LinkedIn profile, and ran a targeted networking plan | [Progress and metrics](progress/metrics.md) |
 | 6. Governance | Defined how AI was used, where humans decided, and how personal data was handled | [AI use governance](governance/ai-use-governance.md) |
@@ -37,6 +37,7 @@ I was given a common piece of advice: *join a large organisation in a service de
 ## Key findings
 
 - **The service desk is a minority route.** Across 120 professionals, only 7 moved into their role directly from a service desk or IT support position. Around one in five had service desk experience somewhere in their history.
+- **An earlier exploratory study pointed the same way.** Of 66 SAM/ITAM and IT governance professionals across Australia, 6 (about 10%) had a service desk or IT support background, no clear internal move from the service desk was found, and the median time from service desk role to target role was about 6 years.
 - **Service Management is the most natural next step from the service desk.** 9 of 30 Service Management professionals had service desk experience, the highest of the four roles.
 - **SAM/ITAM is reached through procurement, licensing and consulting.** Procurement, contracts and licensing or vendor roles were a common immediately prior step for SAM professionals.
 - **Internal moves from the service desk were rare.** Only 7 people across all four roles moved into the role within the same organisation as their previous position.
@@ -73,7 +74,7 @@ Full detail is in [AI use governance](governance/ai-use-governance.md).
 ```
 README.md
 findings/
-  career-pathways.md          120-profile career pathway analysis
+  career-pathways.md          Career pathway analysis (66 and 120 profiles)
   application-outcome-model.md  Simulation of application outcomes
   desk-research.md            Practitioner and public sector sources
 decisions/
@@ -121,7 +122,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 |---|---|---|
 | 1. 시장 조사 | 직무 요건 검토, 지원 결과 모델링(10,000회 시뮬레이션) | [지원 결과 모델](findings/application-outcome-model.md#한국어) |
 | 2. 문헌 조사 | 실무자 블로그, 커뮤니티, 공공부문 커리어 프레임워크 검토 | [문헌 조사 요약](findings/desk-research.md#한국어) |
-| 3. 경력 경로 분석 | 시드니·브리즈번·멜번 전문가 120명(직무별 30명)의 경력 분석 | [경력 경로 분석 결과](findings/career-pathways.md#한국어) |
+| 3. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사 | [경력 경로 분석 결과](findings/career-pathways.md#한국어) |
 | 4. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
 | 5. 실행 | 이력서·LinkedIn 재구성, 타깃 네트워킹 | [진행 현황과 지표](progress/metrics.md#한국어) |
 | 6. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
@@ -129,6 +130,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 ### 주요 결과
 
 - **서비스데스크는 소수 경로입니다.** 120명 중 서비스데스크나 IT 지원 직무에서 바로 넘어온 사람은 7명뿐이었습니다. 경력 어딘가에 서비스데스크 경험이 있는 사람은 약 5명 중 1명이었습니다.
+- **앞서 진행한 탐색 조사도 같은 방향이었습니다.** 호주 전역의 SAM/ITAM·IT 거버넌스 전문가 66명 중 서비스데스크·IT 지원 출신은 6명(약 10%)이었고, 서비스데스크에서 같은 조직의 목표 직무로 옮긴 명확한 사례는 없었습니다. 서비스데스크 직무에서 목표 직무까지 걸린 기간의 중간값은 약 6년이었습니다.
 - **서비스데스크에서 가장 자연스러운 다음 단계는 서비스 매니지먼트입니다.** 서비스 매니지먼트 직무 30명 중 9명이 서비스데스크 경험이 있어, 네 직무 중 가장 높았습니다.
 - **SAM/ITAM은 구매·라이선스·컨설팅을 거쳐 도달합니다.** SAM 직무 직전 경력으로 구매·계약, 라이선스·벤더 직무가 자주 나타났습니다.
 - **서비스데스크에서의 내부 이동은 드물었습니다.** 네 직무 전체에서 같은 조직 안에서 해당 직무로 옮긴 사람은 7명뿐이었습니다.
