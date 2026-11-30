@@ -9,14 +9,13 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | Activity | AI role | Human role (me) |
 |---|---|---|
 | Market and desk research | Searched, summarised and cited sources | Set the questions and judged relevance |
-| Career pathway analysis | Helped classify roles from public career histories | Defined the categories and interpreted results |
+| Career pathway analysis | Reviewed public profiles and classified roles | Defined the categories and interpreted results |
 | Resume and LinkedIn drafting | Drafted text from my master resume | Corrected every factual claim and approved all wording |
-| Networking | Helped define the target role types and locations | Set the targeting rules and exclusions, and approved all outreach |
 | Decisions | Presented evidence and options | Made every decision |
 
 ## Controls
 
-**1. Human approval before external actions.** No connection request, message, application or profile change was made without my explicit instruction.
+**1. Human approval before external actions.** No message, application or profile change was made without my explicit instruction.
 
 **2. Single source of truth.** AI drafts could only use experience recorded in my master resume. Nothing could be invented or inflated. When drafts overstated my role (for example, describing support work as ownership), I corrected them.
 
@@ -27,8 +26,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 - No names, profile URLs or individual career details are stored in this repository.
 - Working data used for analysis was deleted after the counts were produced.
 
-**5. Exclusion rules.** Former colleagues from my previous employer were excluded from networking outreach, by my own rule.
-
 ## Risk register
 
 | Risk | Likelihood | Impact | Mitigation |
@@ -37,7 +34,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | Analysis misclassifies careers and leads to a wrong conclusion | Medium | Medium | Limitations documented; findings used as direction, not proof |
 | Personal data of third parties is exposed | Low | High | Aggregated results only; working data deleted |
 | Over-reliance on AI judgement for career decisions | Medium | Medium | Decisions recorded with evidence and owned by me |
-| Outreach perceived as spam | Medium | Medium | Targeted criteria and no generic messages |
 
 ## Lessons learned
 
@@ -58,14 +54,13 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | 활동 | AI의 역할 | 사람(나)의 역할 |
 |---|---|---|
 | 시장·문헌 조사 | 자료 검색, 요약, 출처 제시 | 질문 설정, 관련성 판단 |
-| 경력 경로 분석 | 공개된 경력 정보의 직무 분류 보조 | 분류 기준 정의, 결과 해석 |
+| 경력 경로 분석 | 공개 프로필 검토, 직무 분류 | 분류 기준 정의, 결과 해석 |
 | 이력서·LinkedIn 초안 | 마스터 이력서를 바탕으로 초안 작성 | 모든 사실 확인과 수정, 최종 문구 승인 |
-| 네트워킹 | 대상 직무와 지역 정의 보조 | 대상 기준과 제외 기준 설정, 모든 연결 요청 승인 |
 | 결정 | 근거와 선택지 제시 | 모든 결정 |
 
 ### 통제
 
-**1. 외부 행동 전 사람의 승인.** 연결 요청, 메시지, 지원서 제출, 프로필 수정은 모두 제 명시적인 지시가 있을 때만 진행했습니다.
+**1. 외부 행동 전 사람의 승인.** 메시지, 지원서 제출, 프로필 수정은 모두 제 명시적인 지시가 있을 때만 진행했습니다.
 
 **2. 단일 기준 자료.** AI 초안은 마스터 이력서에 기록된 경력만 쓸 수 있습니다. 지어내거나 부풀리는 것은 허용하지 않습니다. 초안이 제 역할을 과장했을 때는(예: 지원 업무를 주도한 것처럼 표현) 직접 수정했습니다.
 
@@ -76,8 +71,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 - 이 레포에는 이름, 프로필 주소, 개인 경력 정보를 저장하지 않습니다.
 - 분석에 쓴 작업 데이터는 집계가 끝난 뒤 삭제했습니다.
 
-**5. 제외 규칙.** 제 기준에 따라 이전 직장 동료는 네트워킹 대상에서 제외했습니다.
-
 ### 리스크 관리표
 
 | 리스크 | 가능성 | 영향 | 대응 |
@@ -86,7 +79,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | 분석에서 경력을 잘못 분류해 잘못된 결론에 도달 | 중 | 중 | 한계를 문서화, 결과는 증거가 아닌 방향으로만 사용 |
 | 제3자 개인정보 노출 | 하 | 상 | 집계 결과만 공개, 작업 데이터 삭제 |
 | 커리어 결정에서 AI 판단에 과도하게 의존 | 중 | 중 | 결정마다 근거를 기록하고 내가 책임짐 |
-| 연결 요청이 스팸으로 보임 | 중 | 중 | 대상 기준 설정, 일반적인 메시지 사용 안 함 |
 
 ### 배운 점
 

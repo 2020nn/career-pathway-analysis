@@ -27,7 +27,7 @@ For each profile, the experience history was reviewed to identify:
 4. Whether **service desk or IT support** experience appeared anywhere earlier in the career.
 5. The **years from first listed role** to the target role.
 
-Publicly visible career histories were reviewed and classified. Only aggregated counts were kept. The working data was deleted once the analysis was complete.
+Profiles were reviewed with AI browser assistance. Only aggregated counts were kept. The working data was deleted once the analysis was complete.
 
 ## Results (Study 2, n = 120)
 
@@ -117,7 +117,7 @@ Profiles where no position clearly matched the target role type were excluded fr
 4. 그 이전 경력 어딘가에 **서비스데스크·IT 지원** 경험이 있는지
 5. **첫 직장부터** 목표 직무까지 걸린 기간
 
-공개된 경력 정보를 검토해 분류했습니다. 집계된 숫자만 남겼고, 분석에 쓴 작업 데이터는 분석이 끝난 뒤 삭제했습니다.
+프로필 검토에는 AI 브라우저 보조를 사용했습니다. 집계된 숫자만 남겼고, 분석에 쓴 작업 데이터는 분석이 끝난 뒤 삭제했습니다.
 
 ### 결과 (2차 조사, 120명)
 

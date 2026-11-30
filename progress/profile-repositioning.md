@@ -51,14 +51,13 @@ The master resume is not written once. It is updated continuously as the project
 **4. Rules applied every time.**
 - Job titles only, with no classification grades.
 - Nothing added that is not in the master resume.
-- Former colleagues excluded from outreach.
 
 ## What improved compared with the start
 
 - **Time per application is lower.** A verified master resume and fixed templates mean each application starts from checked content.
 - **Targeting is clearer.** I apply to role families supported by evidence, not to every open IT role.
 - **Fewer errors.** The rebuttal and verification steps catch overstatement before anything is sent.
-- **Visibility is higher.** In the week after repositioning, the profile had 88 views and 9 search appearances, and the network grew towards the 400-connection goal.
+- **Visibility is higher.** In the week after repositioning, the profile had 88 views and 9 search appearances.
 
 ---
 
@@ -115,11 +114,10 @@ The master resume is not written once. It is updated continuously as the project
 **4. 매번 적용한 규칙.**
 - 직함만 쓰고 직급 등급은 쓰지 않습니다.
 - 마스터 이력서에 없는 내용은 추가하지 않습니다.
-- 이전 직장 동료는 네트워킹 대상에서 제외합니다.
 
 ### 처음과 비교해 개선된 점
 
 - **지원 한 건에 드는 시간이 줄었습니다.** 검증된 마스터 이력서와 정해진 템플릿 덕분에 매번 확인된 내용에서 시작합니다.
 - **목표가 명확해졌습니다.** 모든 IT 공고가 아니라 근거가 있는 직무군에 지원합니다.
 - **오류가 줄었습니다.** 반박·검증 단계에서 과장된 표현을 보내기 전에 잡아냅니다.
-- **노출이 늘었습니다.** 재구성 후 일주일 동안 프로필 조회 88회, 검색 노출 9회를 기록했고, 네트워크도 400명 목표를 향해 늘고 있습니다.
+- **노출이 늘었습니다.** 재구성 후 일주일 동안 프로필 조회 88회, 검색 노출 9회를 기록했습니다.

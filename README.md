@@ -35,7 +35,7 @@ I was given a common piece of advice: *join a large organisation in a service de
 | 2. Desk research | Reviewed practitioner blogs, forums and public sector career frameworks | [Desk research summary](findings/desk-research.md) |
 | 3. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role). The second study was redesigned using lessons from the first | [Career pathway findings](findings/career-pathways.md), [How the method improved](findings/method-iterations.md) |
 | 4. Decision | Compared "service desk then internal move" against "direct step-up" using the evidence | [Decision record](decisions/001-direct-step-up.md) |
-| 5. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, kept a continuously updated master resume in sync with LinkedIn, and ran a targeted networking plan | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
+| 5. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, and kept a continuously updated master resume in sync with LinkedIn | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
 | 6. Governance | Defined how AI was used, where humans decided, and how personal data was handled | [AI use governance](governance/ai-use-governance.md) |
 
 ## Key findings
@@ -70,7 +70,7 @@ Details are in [Repositioning process](progress/profile-repositioning.md).
 
 AI (Claude) was used as a research and drafting assistant. Every decision in this project was made by me. The controls I applied included:
 
-- **Human approval** before any external action, such as sending a connection request or submitting an application.
+- **Human approval** before any external action, such as submitting an application or changing my profile.
 - **Data minimisation:** only aggregated, anonymised counts are published. No names or individual profile details are retained or shared.
 - **Verification:** every AI-generated draft goes through a rebuttal and verification step before use (see [workflow](workflow/application-workflow.md)).
 - **Honesty constraint:** AI-drafted materials may only use experience that is in my verified master resume. Nothing is invented or inflated.
@@ -87,7 +87,6 @@ Full detail is in [AI use governance](governance/ai-use-governance.md).
 | Starting point for each application | Rewrite from scratch | Start from a verified master resume and fixed workflow |
 | Career direction | Unclear, mostly based on advice | Based on the career histories of 186 professionals across two studies |
 | Profile | Positioned as IT support | Positioned around licensing, governance and compliance (independent review 6.5 to 7.5 out of 10) |
-| Network | Built without a clear target focus | Targeted practitioners and specialist recruiters in four role areas |
 
 ### Time saved
 
@@ -133,7 +132,7 @@ governance/
 workflow/
   application-workflow.md     Six-step AI-assisted application workflow
 progress/
-  metrics.md                  Networking and profile metrics over time
+  metrics.md                  Profile and application metrics over time
   profile-repositioning.md    Resume and LinkedIn rebuild, before and after, checks
 ```
 
@@ -178,7 +177,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 | 2. 문헌 조사 | 실무자 블로그, 커뮤니티, 공공부문 커리어 프레임워크 검토 | [문헌 조사 요약](findings/desk-research.md#한국어) |
 | 3. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사. 1차 조사에서 얻은 교훈으로 2차 조사를 다시 설계 | [경력 경로 분석 결과](findings/career-pathways.md#한국어), [분석 방법 개선 과정](findings/method-iterations.md#한국어) |
 | 4. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
-| 5. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, LinkedIn과 동기화되는 마스터 이력서를 계속 업데이트, 타깃 네트워킹 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
+| 5. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, LinkedIn과 동기화되는 마스터 이력서를 계속 업데이트 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
 | 6. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
 
 ### 주요 결과
@@ -213,7 +212,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 
 AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝트의 모든 결정은 제가 내렸습니다. 적용한 통제는 다음과 같습니다.
 
-- **사람의 승인:** 연결 요청이나 지원서 제출 같은 외부 행동은 모두 제 승인 후에만 진행했습니다.
+- **사람의 승인:** 지원서 제출이나 프로필 수정 같은 외부 행동은 모두 제 승인 후에만 진행했습니다.
 - **데이터 최소화:** 집계된 익명 숫자만 공개합니다. 이름이나 개인 프로필 정보는 보관하거나 공유하지 않습니다.
 - **검증:** AI가 만든 초안은 모두 반박·검증 단계를 거친 뒤에 사용합니다([워크플로](workflow/application-workflow.md#한국어) 참고).
 - **정직성 원칙:** AI 초안은 검증된 마스터 이력서에 있는 경력만 사용합니다. 지어내거나 부풀리지 않습니다.
@@ -230,7 +229,6 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 | 지원서 시작점 | 매번 처음부터 다시 작성 | 검증된 마스터 이력서와 정해진 워크플로에서 시작 |
 | 커리어 방향 | 불분명, 주로 주변 조언에 의존 | 두 차례 조사로 186명의 실제 경력을 근거로 설정 |
 | 프로필 | IT 지원 중심 | 라이선스·거버넌스·컴플라이언스 중심 (독립 검토 점수 6.5 → 7.5) |
-| 네트워크 | 목표 없이 형성된 네트워크 | 네 직무 분야의 실무자와 전문 리크루터 |
 
 #### 시간을 얼마나 줄였나
 
@@ -276,7 +274,7 @@ governance/
 workflow/
   application-workflow.md     AI 활용 6단계 지원서 워크플로
 progress/
-  metrics.md                  네트워킹·프로필 지표 추이
+  metrics.md                  프로필·지원 지표 추이
   profile-repositioning.md    이력서·LinkedIn 재구성 전후 비교와 검증
 ```
 
