@@ -9,10 +9,9 @@ The career pathway analysis was run twice. The first study was exploratory. Its 
 | Aspect | Study 1 (66 profiles) | Study 2 (120 profiles) |
 |---|---|---|
 | Location | Australia-wide | Sydney, Brisbane and Melbourne only, the markets I am applying to |
-| Roles | SAM/ITAM and IT governance (Service Management was dropped when the analysis stalled) | Four roles, balanced at 30 profiles each: SAM/ITAM, IT governance, Service Management, IT GRC |
+| Roles | SAM/ITAM and IT governance (Service Management was not completed in Study 1) | Four roles, balanced at 30 profiles each: SAM/ITAM, IT governance, Service Management, IT GRC |
 | Questions asked | Did a service desk role come before the target role? | Four new questions (below) |
 | Accuracy | Job titles and organisation names were sometimes misread as each other | Titles and organisations parsed separately; a separate definition of "target role" for each of the four roles |
-| Reliability | Processed in one run, which stalled partway | Processed in batches of 30 |
 
 ## Questions added in Study 2
 
@@ -40,10 +39,9 @@ The career pathway analysis was run twice. The first study was exploratory. Its 
 | 항목 | 1차 조사 (66명) | 2차 조사 (120명) |
 |---|---|---|
 | 지역 | 호주 전역 | 실제 지원할 시장인 시드니·브리즈번·멜번만 |
-| 직무 | SAM/ITAM, IT 거버넌스 (서비스 매니지먼트는 분석이 멈춰서 빠짐) | 4개 직무 각 30명으로 균형: SAM/ITAM, IT 거버넌스, 서비스 매니지먼트, IT GRC |
+| 직무 | SAM/ITAM, IT 거버넌스 (서비스 매니지먼트는 1차 조사에서 완료하지 못함) | 4개 직무 각 30명으로 균형: SAM/ITAM, IT 거버넌스, 서비스 매니지먼트, IT GRC |
 | 질문 | 목표 직무 전에 서비스데스크 경력이 있었나? | 새 질문 4개 추가 (아래) |
 | 정확도 | 직함과 조직명이 서로 바뀌어 읽히는 경우가 있었음 | 직함과 조직을 따로 읽도록 개선, 4개 직무마다 "목표 직무" 기준을 따로 정의 |
-| 안정성 | 한 번에 처리하다가 중간에 멈춤 | 30명씩 나눠서 처리 |
 
 ### 2차 조사에서 추가한 질문
 

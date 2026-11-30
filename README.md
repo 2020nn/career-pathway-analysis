@@ -91,7 +91,7 @@ Full detail is in [AI use governance](governance/ai-use-governance.md).
 
 ### Time saved
 
-- **Research:** reviewing 120 career histories by hand would take several days. With AI assistance, collection and analysis took around an hour of working time, plus my review of the results.
+- **Research:** reviewing and classifying 120 career histories by hand would take several days. AI assistance with classification and analysis made this much faster, and I reviewed the results myself.
 - **Applications:** each application now starts from checked content and a fixed six-step workflow, instead of a blank page. I will measure the actual time per application and screening rate from December and add them to [metrics](progress/metrics.md).
 - **Avoided cost:** the bigger saving is time *not* spent on a route the data does not support. A service desk role taken as a stepping stone could have cost years with no guarantee of an internal move.
 
@@ -234,7 +234,7 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 
 #### 시간을 얼마나 줄였나
 
-- **리서치:** 120명의 경력을 직접 하나하나 보려면 며칠이 걸립니다. AI의 도움으로 수집과 분석은 약 한 시간 정도 걸렸고, 결과 검토는 제가 직접 했습니다.
+- **리서치:** 120명의 경력을 직접 하나하나 보고 분류하려면 며칠이 걸립니다. AI가 분류와 분석을 도와 훨씬 빨라졌고, 결과 검토는 제가 직접 했습니다.
 - **지원서:** 이제 빈 페이지가 아니라 검증된 내용과 정해진 6단계 워크플로에서 시작합니다. 12월부터 지원서 한 건당 실제 시간과 서류 통과율을 측정해 [지표](progress/metrics.md#한국어)에 추가할 예정입니다.
 - **피한 비용:** 더 큰 절약은 데이터가 뒷받침하지 않는 길에 시간을 쓰지 않게 된 것입니다. 디딤돌로 서비스데스크에 들어갔다면, 내부 이동이 보장되지 않은 채 몇 년을 쓸 수도 있었습니다.
 

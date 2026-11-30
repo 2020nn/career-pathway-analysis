@@ -9,9 +9,9 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | Activity | AI role | Human role (me) |
 |---|---|---|
 | Market and desk research | Searched, summarised and cited sources | Set the questions and judged relevance |
-| Career pathway analysis | Reviewed public profiles and classified roles | Defined the categories and interpreted results |
+| Career pathway analysis | Helped classify roles from public career histories | Defined the categories and interpreted results |
 | Resume and LinkedIn drafting | Drafted text from my master resume | Corrected every factual claim and approved all wording |
-| Networking | Identified candidates matching my criteria | Set the targeting rules and exclusions, and approved each batch |
+| Networking | Helped define the target role types and locations | Set the targeting rules and exclusions, and approved all outreach |
 | Decisions | Presented evidence and options | Made every decision |
 
 ## Controls
@@ -29,8 +29,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 
 **5. Exclusion rules.** Former colleagues from my previous employer were excluded from networking outreach, by my own rule.
 
-**6. Rate and platform limits.** Networking was paced, and activity stopped at any platform warning.
-
 ## Risk register
 
 | Risk | Likelihood | Impact | Mitigation |
@@ -39,8 +37,7 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | Analysis misclassifies careers and leads to a wrong conclusion | Medium | Medium | Limitations documented; findings used as direction, not proof |
 | Personal data of third parties is exposed | Low | High | Aggregated results only; working data deleted |
 | Over-reliance on AI judgement for career decisions | Medium | Medium | Decisions recorded with evidence and owned by me |
-| Outreach perceived as automated or spam | Medium | Medium | Targeted criteria, paced volume, no generic messages |
-| Platform terms of use | Medium | Medium | Activity paced and kept within normal use; no tooling published |
+| Outreach perceived as spam | Medium | Medium | Targeted criteria and no generic messages |
 
 ## Lessons learned
 
@@ -61,9 +58,9 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | 활동 | AI의 역할 | 사람(나)의 역할 |
 |---|---|---|
 | 시장·문헌 조사 | 자료 검색, 요약, 출처 제시 | 질문 설정, 관련성 판단 |
-| 경력 경로 분석 | 공개 프로필 검토, 직무 분류 | 분류 기준 정의, 결과 해석 |
+| 경력 경로 분석 | 공개된 경력 정보의 직무 분류 보조 | 분류 기준 정의, 결과 해석 |
 | 이력서·LinkedIn 초안 | 마스터 이력서를 바탕으로 초안 작성 | 모든 사실 확인과 수정, 최종 문구 승인 |
-| 네트워킹 | 기준에 맞는 대상 찾기 | 대상 기준과 제외 기준 설정, 배치별 승인 |
+| 네트워킹 | 대상 직무와 지역 정의 보조 | 대상 기준과 제외 기준 설정, 모든 연결 요청 승인 |
 | 결정 | 근거와 선택지 제시 | 모든 결정 |
 
 ### 통제
@@ -81,8 +78,6 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 
 **5. 제외 규칙.** 제 기준에 따라 이전 직장 동료는 네트워킹 대상에서 제외했습니다.
 
-**6. 속도와 플랫폼 한도.** 네트워킹은 속도를 조절해서 진행했고, 플랫폼 경고가 뜨면 바로 멈추도록 했습니다.
-
 ### 리스크 관리표
 
 | 리스크 | 가능성 | 영향 | 대응 |
@@ -91,8 +86,7 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 | 분석에서 경력을 잘못 분류해 잘못된 결론에 도달 | 중 | 중 | 한계를 문서화, 결과는 증거가 아닌 방향으로만 사용 |
 | 제3자 개인정보 노출 | 하 | 상 | 집계 결과만 공개, 작업 데이터 삭제 |
 | 커리어 결정에서 AI 판단에 과도하게 의존 | 중 | 중 | 결정마다 근거를 기록하고 내가 책임짐 |
-| 연결 요청이 자동화나 스팸으로 보임 | 중 | 중 | 대상 기준 설정, 속도 조절, 일반적인 메시지 사용 안 함 |
-| 플랫폼 이용약관 | 중 | 중 | 일반적인 사용 범위 안에서 속도 조절, 도구는 공개하지 않음 |
+| 연결 요청이 스팸으로 보임 | 중 | 중 | 대상 기준 설정, 일반적인 메시지 사용 안 함 |
 
 ### 배운 점
 

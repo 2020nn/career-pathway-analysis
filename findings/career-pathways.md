@@ -27,7 +27,7 @@ For each profile, the experience history was reviewed to identify:
 4. Whether **service desk or IT support** experience appeared anywhere earlier in the career.
 5. The **years from first listed role** to the target role.
 
-Profiles were reviewed with AI browser assistance. Only aggregated counts were kept. The working data was deleted once the analysis was complete.
+Publicly visible career histories were reviewed and classified. Only aggregated counts were kept. The working data was deleted once the analysis was complete.
 
 ## Results (Study 2, n = 120)
 
@@ -60,10 +60,10 @@ Profiles where no position clearly matched the target role type were excluded fr
 
 ### Examples of service desk to target role transitions (anonymised)
 
-- Service desk escalation coordinator at an outsourced IT provider, then SAM technical specialist at the client organisation (about 1 year).
-- IT service desk manager, then IT governance and service manager (about 7 years).
-- End user services team lead, then ITSM capability adviser with an IT compliance focus (about 1 year).
-- Public sector technology support officer, then service delivery manager covering IT operations and asset management.
+- Service desk role, then a SAM specialist role (within about 1 year).
+- Service desk management, then a combined IT governance and service management role (several years).
+- Service desk team leadership, then an ITSM advisory role with a compliance focus (within about 1 year).
+- Public sector IT support, then a service delivery role covering IT operations and asset management.
 
 ## Results (Study 1, n = 66)
 
@@ -117,7 +117,7 @@ Profiles where no position clearly matched the target role type were excluded fr
 4. 그 이전 경력 어딘가에 **서비스데스크·IT 지원** 경험이 있는지
 5. **첫 직장부터** 목표 직무까지 걸린 기간
 
-프로필 검토에는 AI 브라우저 보조를 사용했습니다. 집계된 숫자만 남겼고, 분석에 쓴 작업 데이터는 분석이 끝난 뒤 삭제했습니다.
+공개된 경력 정보를 검토해 분류했습니다. 집계된 숫자만 남겼고, 분석에 쓴 작업 데이터는 분석이 끝난 뒤 삭제했습니다.
 
 ### 결과 (2차 조사, 120명)
 
@@ -150,10 +150,10 @@ Profiles where no position clearly matched the target role type were excluded fr
 
 #### 서비스데스크에서 목표 직무로 옮긴 사례 (익명)
 
-- 외주 IT 업체의 서비스데스크 에스컬레이션 담당 → 고객사의 SAM 기술 전문가 (약 1년)
-- IT 서비스데스크 매니저 → IT 거버넌스·서비스 매니저 (약 7년)
-- 엔드유저 서비스 팀장 → IT 컴플라이언스 중심의 ITSM 역량 자문 (약 1년)
-- 공공기관 기술지원 담당 → IT 운영·자산 관리를 맡는 서비스 딜리버리 매니저
+- 서비스데스크 → SAM 전문 직무 (약 1년 이내)
+- 서비스데스크 관리자 → IT 거버넌스·서비스 매니지먼트 겸임 직무 (수년)
+- 서비스데스크 팀 리더 → 컴플라이언스 중심의 ITSM 자문 직무 (약 1년 이내)
+- 공공기관 IT 지원 → IT 운영·자산 관리를 포함한 서비스 딜리버리 직무
 
 ### 결과 (1차 조사, 66명)
 

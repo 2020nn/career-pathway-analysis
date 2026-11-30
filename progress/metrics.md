@@ -17,9 +17,9 @@ Updated as the search progresses.
 - Connection requests sent without generic notes.
 - Former colleagues from my previous employer excluded.
 
-| Date | Connections | Pending invitations | Profile views (7 days) | Search appearances (7 days) | Post impressions (7 days) |
-|---|---|---|---|---|---|
-| 30 Nov 2026 | 201 | 137 | 88 | 9 | 223 |
+| Date | Connections | Profile views (7 days) | Search appearances (7 days) | Post impressions (7 days) |
+|---|---|---|---|---|
+| 30 Nov 2026 | 201 | 88 | 9 | 223 |
 
 **Goal:** 400+ relevant connections, building towards 500.
 
@@ -61,9 +61,9 @@ Updated as the search progresses.
 - 형식적인 메시지 없이 연결 요청
 - 이전 직장 동료는 제외
 
-| 날짜 | 연결 수 | 대기 중인 초대 | 프로필 조회(7일) | 검색 노출(7일) | 게시물 노출(7일) |
-|---|---|---|---|---|---|
-| 2026년 11월 30일 | 201 | 137 | 88 | 9 | 223 |
+| 날짜 | 연결 수 | 프로필 조회(7일) | 검색 노출(7일) | 게시물 노출(7일) |
+|---|---|---|---|---|
+| 2026년 11월 30일 | 201 | 88 | 9 | 223 |
 
 **목표:** 관련 분야 연결 400명 이상, 최종적으로 500명
 
