@@ -1,5 +1,7 @@
 # Data-Driven Career Transition: From IT Service Desk to Software Asset Management, IT Governance and GRC
 
+**[English](#the-question) | [한국어](#한국어)**
+
 An AI-assisted, human-governed case study on planning a career move in the Australian technology market. Instead of applying broadly and hoping for the best, I treated my own career transition as a small research and governance project: I defined the question, gathered evidence, tested the advice I had been given against the data, made a decision, and then executed and measured it.
 
 > **Status:** In progress (started November 2026). Results and metrics are updated as the search progresses.
@@ -87,3 +89,77 @@ progress/
 ---
 
 *Author: Scarlett (Minju) Kim. Bilingual English/Korean. Feedback and conversations are welcome via LinkedIn.*
+
+---
+
+## 한국어
+
+# 데이터 기반 커리어 전환: IT 서비스데스크에서 소프트웨어 자산 관리(SAM)·IT 거버넌스·GRC로
+
+AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서의 커리어 전환 케이스 스터디입니다. 무작정 지원하는 대신 제 커리어 전환을 하나의 작은 리서치·거버넌스 프로젝트로 다뤘습니다. 질문을 정의하고, 근거를 모으고, 들었던 조언을 데이터로 검증하고, 결정을 내린 뒤 실행하고 측정했습니다.
+
+> **진행 상태:** 진행 중 (2026년 11월 시작). 구직이 진행되는 대로 결과와 지표를 업데이트합니다.
+
+### 질문
+
+저는 IT 서비스데스크 업무, 소프트웨어 라이선스 감사, 사용자 접근 권한 검토, ICT 구매 지원, AML/CTF(자금세탁·테러자금 방지) 현장 컴플라이언스 경험이 있습니다. 목표는 다음 네 분야 중 하나로 한 단계 올라가는 것입니다.
+
+- 소프트웨어 자산 관리(SAM) / IT 자산 관리(ITAM)
+- IT 거버넌스
+- IT 서비스 매니지먼트(ITSM)
+- IT 거버넌스·리스크·컴플라이언스(GRC)
+
+흔히 듣는 조언이 있었습니다. *"큰 조직에 서비스데스크로 들어간 뒤 내부 이동을 하라."* 이 길을 택하기 전에 다음을 알고 싶었습니다.
+
+1. 호주에서 사람들은 실제로 어떻게 이 직무에 도달했는가?
+2. 서비스데스크 출신은 얼마나 되며, 시간은 얼마나 걸렸는가?
+3. 서비스데스크에서의 내부 이동은 현실적인 경로인가, 아니면 바로 스텝업하는 것이 더 효과적인가?
+
+### 진행한 작업
+
+| 단계 | 활동 | 결과물 |
+|---|---|---|
+| 1. 시장 조사 | 직무 요건 검토, 지원 결과 모델링(10,000회 시뮬레이션) | [지원 결과 모델](findings/application-outcome-model.md#한국어) |
+| 2. 문헌 조사 | 실무자 블로그, 커뮤니티, 공공부문 커리어 프레임워크 검토 | [문헌 조사 요약](findings/desk-research.md#한국어) |
+| 3. 경력 경로 분석 | 시드니·브리즈번·멜번 전문가 120명(직무별 30명)의 경력 분석 | [경력 경로 분석 결과](findings/career-pathways.md#한국어) |
+| 4. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
+| 5. 실행 | 이력서·LinkedIn 재구성, 타깃 네트워킹 | [진행 현황과 지표](progress/metrics.md#한국어) |
+| 6. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
+
+### 주요 결과
+
+- **서비스데스크는 소수 경로입니다.** 120명 중 서비스데스크나 IT 지원 직무에서 바로 넘어온 사람은 7명뿐이었습니다. 경력 어딘가에 서비스데스크 경험이 있는 사람은 약 5명 중 1명이었습니다.
+- **서비스데스크에서 가장 자연스러운 다음 단계는 서비스 매니지먼트입니다.** 서비스 매니지먼트 직무 30명 중 9명이 서비스데스크 경험이 있어, 네 직무 중 가장 높았습니다.
+- **SAM/ITAM은 구매·라이선스·컨설팅을 거쳐 도달합니다.** SAM 직무 직전 경력으로 구매·계약, 라이선스·벤더 직무가 자주 나타났습니다.
+- **서비스데스크에서의 내부 이동은 드물었습니다.** 네 직무 전체에서 같은 조직 안에서 해당 직무로 옮긴 사람은 7명뿐이었습니다.
+- **이 직무들은 보통 경력 중반에 도달합니다.** 첫 직장부터 목표 직무까지 걸린 기간의 중간값은 6년(IT GRC)에서 11년(서비스 매니지먼트)이었습니다.
+
+### 결정
+
+근거는 내부 이동을 주력 전략으로 삼는 것을 뒷받침하지 않았습니다. 그래서 **스텝업 직무에 바로 지원하는 것**을 우선하고, 다음 두 분야를 앞세우기로 했습니다.
+
+- **소프트웨어 자산 관리:** 라이선스 감사, 라이선스 주문·갱신, ICT 구매 지원 경험
+- **서비스 매니지먼트:** 메이저 인시던트 커뮤니케이션, ITSM 도구 설정, 시스템 전환 테스트 경험
+
+서비스데스크 직무는 내부 이동 경로를 미리 확인할 수 있는 경우에만 고려합니다. 예를 들어 대행(higher duties) 제도가 있는 공공기관입니다.
+
+### AI 사용 방식과 통제
+
+AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝트의 모든 결정은 제가 내렸습니다. 적용한 통제는 다음과 같습니다.
+
+- **사람의 승인:** 연결 요청이나 지원서 제출 같은 외부 행동은 모두 제 승인 후에만 진행했습니다.
+- **데이터 최소화:** 집계된 익명 숫자만 공개합니다. 이름이나 개인 프로필 정보는 보관하거나 공유하지 않습니다.
+- **검증:** AI가 만든 초안은 모두 반박·검증 단계를 거친 뒤에 사용합니다([워크플로](workflow/application-workflow.md#한국어) 참고).
+- **정직성 원칙:** AI 초안은 검증된 마스터 이력서에 있는 경력만 사용합니다. 지어내거나 부풀리지 않습니다.
+
+자세한 내용은 [AI 사용 거버넌스](governance/ai-use-governance.md#한국어)에 있습니다.
+
+### 한계
+
+- 표본이 작고(66명, 120명) LinkedIn 검색 결과에서 뽑았기 때문에, 눈에 잘 띄는 프로필이 더 많이 포함됐을 수 있습니다.
+- 직함 키워드로 분류했기 때문에 일부 경력은 "기타"로 분류됐습니다.
+- 결과는 사람들이 걸어온 경로를 보여줄 뿐, 개인의 결과를 예측하지는 않습니다.
+
+---
+
+*작성자: Scarlett (김민주). 영어·한국어 이중언어. 피드백과 대화는 LinkedIn으로 언제든 환영합니다.*
