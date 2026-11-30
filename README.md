@@ -1,12 +1,16 @@
 # Data-Driven Career Transition: From IT Service Desk to Software Asset Management, IT Governance and GRC
 
-**[English](#the-question) | [한국어](#한국어)**
+**[English](#why-i-started) | [한국어](#한국어)**
 
 An AI-assisted, human-governed case study on planning a career move in the Australian technology market. Instead of applying broadly and hoping for the best, I treated my own career transition as a small research and governance project: I defined the question, gathered evidence, tested the advice I had been given against the data, made a decision, and then executed and measured it.
 
 > **Status:** In progress (started November 2026). Results and metrics are updated as the search progresses.
 
 ---
+
+## Why I started
+
+My first approach was to apply widely with a general IT support resume. It took a lot of time, and each application was only loosely aimed at the roles I actually wanted. I started this project to replace volume with direction: find out where my experience realistically leads, then spend time only on applications, profile changes and networking that move me towards that target.
 
 ## The question
 
@@ -29,9 +33,9 @@ I was given a common piece of advice: *join a large organisation in a service de
 |---|---|---|
 | 1. Market research | Reviewed role requirements and modelled application outcomes (10,000-run simulation) | [Application outcome model](findings/application-outcome-model.md) |
 | 2. Desk research | Reviewed practitioner blogs, forums and public sector career frameworks | [Desk research summary](findings/desk-research.md) |
-| 3. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role) | [Career pathway findings](findings/career-pathways.md) |
+| 3. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role). The second study was redesigned using lessons from the first | [Career pathway findings](findings/career-pathways.md), [How the method improved](findings/method-iterations.md) |
 | 4. Decision | Compared "service desk then internal move" against "direct step-up" using the evidence | [Decision record](decisions/001-direct-step-up.md) |
-| 5. Execution | Rebuilt my resume and LinkedIn profile, and ran a targeted networking plan | [Progress and metrics](progress/metrics.md) |
+| 5. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, and ran a targeted networking plan | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
 | 6. Governance | Defined how AI was used, where humans decided, and how personal data was handled | [AI use governance](governance/ai-use-governance.md) |
 
 ## Key findings
@@ -51,6 +55,16 @@ The evidence did not support the internal-move route as the primary strategy. I 
 - **Service Management**: drawing on major incident communications, ITSM tool configuration and migration testing.
 
 Service desk roles are considered only where an internal pathway can be verified in advance, such as public sector agencies with formal higher duties arrangements.
+
+## Continuous verification
+
+Throughout the project I kept checking three things:
+
+- **Accuracy:** every claim in my resume and profile matches what I actually did. AI drafts that overstated my role were corrected.
+- **Consistency:** dates do not conflict, concurrent activities are labelled, and gaps are explained.
+- **Direction:** every change and every application is checked against the target career path (SAM/ITAM, then IT governance, then AI governance) before work starts.
+
+Details are in [Repositioning process](progress/profile-repositioning.md).
 
 ## How AI was used, and how it was governed
 
@@ -75,6 +89,7 @@ Full detail is in [AI use governance](governance/ai-use-governance.md).
 README.md
 findings/
   career-pathways.md          Career pathway analysis (66 and 120 profiles)
+  method-iterations.md        How Study 2 improved on Study 1
   application-outcome-model.md  Simulation of application outcomes
   desk-research.md            Practitioner and public sector sources
 decisions/
@@ -85,6 +100,7 @@ workflow/
   application-workflow.md     Six-step AI-assisted application workflow
 progress/
   metrics.md                  Networking and profile metrics over time
+  profile-repositioning.md    Resume and LinkedIn rebuild, before and after, checks
 ```
 
 ---
@@ -100,6 +116,10 @@ progress/
 AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서의 커리어 전환 케이스 스터디입니다. 무작정 지원하는 대신 제 커리어 전환을 하나의 작은 리서치·거버넌스 프로젝트로 다뤘습니다. 질문을 정의하고, 근거를 모으고, 들었던 조언을 데이터로 검증하고, 결정을 내린 뒤 실행하고 측정했습니다.
 
 > **진행 상태:** 진행 중 (2026년 11월 시작). 구직이 진행되는 대로 결과와 지표를 업데이트합니다.
+
+### 시작한 이유
+
+처음에는 일반 IT 지원 이력서로 폭넓게 지원했습니다. 시간이 많이 들었고, 지원 하나하나가 실제로 원하는 직무를 제대로 겨냥하지 못했습니다. 그래서 양 대신 방향을 찾기 위해 이 프로젝트를 시작했습니다. 제 경력이 현실적으로 어디로 이어질 수 있는지 먼저 확인하고, 그 목표에 다가가는 지원, 프로필 수정, 네트워킹에만 시간을 쓰는 것이 목적입니다.
 
 ### 질문
 
@@ -122,9 +142,9 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 |---|---|---|
 | 1. 시장 조사 | 직무 요건 검토, 지원 결과 모델링(10,000회 시뮬레이션) | [지원 결과 모델](findings/application-outcome-model.md#한국어) |
 | 2. 문헌 조사 | 실무자 블로그, 커뮤니티, 공공부문 커리어 프레임워크 검토 | [문헌 조사 요약](findings/desk-research.md#한국어) |
-| 3. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사 | [경력 경로 분석 결과](findings/career-pathways.md#한국어) |
+| 3. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사. 1차 조사에서 얻은 교훈으로 2차 조사를 다시 설계 | [경력 경로 분석 결과](findings/career-pathways.md#한국어), [분석 방법 개선 과정](findings/method-iterations.md#한국어) |
 | 4. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
-| 5. 실행 | 이력서·LinkedIn 재구성, 타깃 네트워킹 | [진행 현황과 지표](progress/metrics.md#한국어) |
+| 5. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, 타깃 네트워킹 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
 | 6. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
 
 ### 주요 결과
@@ -144,6 +164,16 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 - **서비스 매니지먼트:** 메이저 인시던트 커뮤니케이션, ITSM 도구 설정, 시스템 전환 테스트 경험
 
 서비스데스크 직무는 내부 이동 경로를 미리 확인할 수 있는 경우에만 고려합니다. 예를 들어 대행(higher duties) 제도가 있는 공공기관입니다.
+
+### 지속적인 검증
+
+프로젝트 내내 세 가지를 계속 확인했습니다.
+
+- **정확성:** 이력서와 프로필의 모든 내용이 실제로 한 일과 일치하는지. 제 역할을 과장한 AI 초안은 수정했습니다.
+- **일관성:** 날짜가 충돌하지 않는지, 동시에 한 활동은 표시했는지, 공백은 설명했는지.
+- **방향성:** 모든 수정과 지원이 목표 커리어 경로(SAM/ITAM → IT 거버넌스 → AI 거버넌스)에 맞는지 작업 전에 확인.
+
+자세한 내용은 [재구성 과정](progress/profile-repositioning.md#한국어)에 있습니다.
 
 ### AI 사용 방식과 통제
 
