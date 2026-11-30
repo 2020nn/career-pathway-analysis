@@ -14,6 +14,15 @@ Applying widely with a general IT support profile was time-consuming and poorly 
 4. **Independent review.** A separate reviewer who had not seen the drafting process critiqued the profile, and the accepted points were applied.
 5. **Keep LinkedIn and the master resume in sync.** Any change made on LinkedIn is reflected in the master resume.
 
+## The master resume as a living document
+
+The master resume is not written once. It is updated continuously as the project goes on:
+
+- **Add-only.** Nothing is deleted, even lower-value or older roles. Tailored resumes choose from it; they never add to it.
+- **Updated whenever a detail is recalled or corrected.** During this project it gained, for example: licence ordering and renewals with legal liaison, ICT procurement support, ITSM template configuration, migration testing details, expense and survey reporting in earlier roles, a small online business run alongside employment, and the reasons for each career gap.
+- **Kept in sync with LinkedIn.** Whenever wording changes on LinkedIn, such as how an audit task is described, the master resume is updated to match, so the two never contradict each other.
+- **Checked before every use.** Each application starts by re-reading the latest master resume, so tailored documents always reflect the current, verified record.
+
 ## Before and after
 
 | Area | Before | After |
@@ -68,6 +77,15 @@ Applying widely with a general IT support profile was time-consuming and poorly 
 3. **LinkedIn 프로필 재구성.** 헤드라인, About, 경력 설명, 스킬, 프로젝트를 라이선스, 감사, 접근 권한 검토, 서비스 매니지먼트, 컴플라이언스 중심으로 다시 썼습니다.
 4. **독립 검토.** 작성 과정을 모르는 별도의 검토자가 프로필을 비판하고, 수용한 지적을 반영했습니다.
 5. **LinkedIn과 마스터 이력서 동기화.** LinkedIn에서 바꾼 내용은 마스터 이력서에도 반영합니다.
+
+### 계속 업데이트되는 마스터 이력서
+
+마스터 이력서는 한 번 쓰고 끝나는 문서가 아닙니다. 프로젝트가 진행되는 동안 계속 업데이트합니다.
+
+- **더하기만 합니다.** 가치가 낮거나 오래된 경력도 지우지 않습니다. 맞춤 이력서는 여기서 골라 쓸 뿐, 여기에 없는 내용을 더하지 않습니다.
+- **기억나거나 바로잡을 내용이 생길 때마다 업데이트합니다.** 이번 프로젝트 동안 예를 들어 다음이 추가됐습니다. 라이선스 주문·갱신과 법무팀 협의, ICT 구매 지원, ITSM 템플릿 설정, 시스템 전환 테스트 세부 내용, 이전 직장의 경비·설문 보고 업무, 직장과 병행한 온라인 사업, 경력 공백마다의 이유.
+- **LinkedIn과 동기화합니다.** LinkedIn에서 표현이 바뀌면(예: 감사 업무를 어떻게 표현하는지) 마스터 이력서도 똑같이 고쳐서, 두 문서가 서로 어긋나지 않게 합니다.
+- **쓸 때마다 다시 확인합니다.** 모든 지원은 최신 마스터 이력서를 다시 읽는 것에서 시작하기 때문에, 맞춤 문서는 항상 현재의 검증된 기록을 반영합니다.
 
 ### 전후 비교
 

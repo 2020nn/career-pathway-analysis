@@ -35,7 +35,7 @@ I was given a common piece of advice: *join a large organisation in a service de
 | 2. Desk research | Reviewed practitioner blogs, forums and public sector career frameworks | [Desk research summary](findings/desk-research.md) |
 | 3. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role). The second study was redesigned using lessons from the first | [Career pathway findings](findings/career-pathways.md), [How the method improved](findings/method-iterations.md) |
 | 4. Decision | Compared "service desk then internal move" against "direct step-up" using the evidence | [Decision record](decisions/001-direct-step-up.md) |
-| 5. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, and ran a targeted networking plan | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
+| 5. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, kept a continuously updated master resume in sync with LinkedIn, and ran a targeted networking plan | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
 | 6. Governance | Defined how AI was used, where humans decided, and how personal data was handled | [AI use governance](governance/ai-use-governance.md) |
 
 ## Key findings
@@ -179,7 +179,7 @@ AI의 도움을 받되 모든 판단은 사람이 내린, 호주 IT 시장에서
 | 2. 문헌 조사 | 실무자 블로그, 커뮤니티, 공공부문 커리어 프레임워크 검토 | [문헌 조사 요약](findings/desk-research.md#한국어) |
 | 3. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사. 1차 조사에서 얻은 교훈으로 2차 조사를 다시 설계 | [경력 경로 분석 결과](findings/career-pathways.md#한국어), [분석 방법 개선 과정](findings/method-iterations.md#한국어) |
 | 4. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
-| 5. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, 타깃 네트워킹 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
+| 5. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, LinkedIn과 동기화되는 마스터 이력서를 계속 업데이트, 타깃 네트워킹 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
 | 6. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
 
 ### 주요 결과
