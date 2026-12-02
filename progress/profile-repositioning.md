@@ -32,7 +32,6 @@ The master resume is not written once. It is updated continuously as the project
 | Career history | Gaps and earlier roles missing | Complete history, with the reason for each gap stated in one line |
 | Skills | Included tools never actually used | Only skills backed by real experience |
 | Projects | None relevant to governance | AI projects and this case study |
-| Independent review score | 6.5 / 10 | 7.5 / 10 |
 
 ## Checks applied throughout
 
@@ -46,7 +45,7 @@ The master resume is not written once. It is updated continuously as the project
 - Concurrent activities are labelled clearly, for example a business run alongside employment.
 - Each gap is explained (relocation and study).
 
-**3. Direction: aligned with the target path.** Every change and every job application was checked against the target role families (SAM/ITAM, Service Management, IT governance and IT GRC) and the salary threshold. For each job description, a fit check rates the contribution to those role families as high, medium or low before any drafting starts.
+**3. Direction: aligned with the target path.** Every change and every job application was checked against the target role families (SAM/ITAM, Service Management, IT governance and IT GRC). For each job description, a fit check rates the contribution to those role families as high, medium or low before any drafting starts.
 
 **4. Rules applied every time.**
 - Job titles only, with no classification grades.
@@ -95,7 +94,6 @@ The master resume is not written once. It is updated continuously as the project
 | 경력 이력 | 공백과 이전 경력 누락 | 전체 이력을 담고, 공백마다 이유를 한 줄로 기재 |
 | 스킬 | 실제로 써보지 않은 도구 포함 | 실제 경험이 뒷받침되는 스킬만 |
 | 프로젝트 | 거버넌스 관련 없음 | AI 프로젝트와 이 케이스 스터디 |
-| 독립 검토 점수 | 6.5 / 10 | 7.5 / 10 |
 
 ### 과정 내내 적용한 검증
 
@@ -109,7 +107,7 @@ The master resume is not written once. It is updated continuously as the project
 - 동시에 한 활동은 명확히 표시했습니다(예: 직장과 병행한 사업).
 - 공백 기간마다 이유를 밝혔습니다(이주와 학업).
 
-**3. 방향성: 목표 경로와 맞는지.** 모든 수정과 지원을 목표 직무군(SAM/ITAM, 서비스 매니지먼트, IT 거버넌스, IT GRC)과 연봉 기준에 비춰 확인했습니다. 채용공고마다 초안 작성 전에 적합성 점검에서 목표 직무 기여도를 높음·보통·낮음으로 판단합니다.
+**3. 방향성: 목표 경로와 맞는지.** 모든 수정과 지원을 목표 직무군(SAM/ITAM, 서비스 매니지먼트, IT 거버넌스, IT GRC)에 비춰 확인했습니다. 채용공고마다 초안 작성 전에 적합성 점검에서 목표 직무 기여도를 높음·보통·낮음으로 판단합니다.
 
 **4. 매번 적용한 규칙.**
 - 직함만 쓰고 직급 등급은 쓰지 않습니다.

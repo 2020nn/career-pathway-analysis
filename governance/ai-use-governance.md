@@ -24,7 +24,7 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 **4. Data minimisation.**
 - Only aggregated, anonymised counts are published.
 - No names, profile URLs or individual career details are stored in this repository.
-- Working data used for analysis was deleted after the counts were produced.
+- Profiles were viewed in LinkedIn search results, not downloaded or saved. Only aggregate counts were recorded.
 
 ## Risk register
 
@@ -32,7 +32,8 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 |---|---|---|---|
 | AI fabricates or inflates experience in applications | Medium | High | Master resume as the single source; human fact-check of every claim |
 | Analysis misclassifies careers and leads to a wrong conclusion | Medium | Medium | Limitations documented; findings used as direction, not proof |
-| Personal data of third parties is exposed | Low | High | Aggregated results only; working data deleted |
+| Personal data of third parties is exposed | Low | High | Profiles viewed, not saved; only aggregate counts recorded and published |
+| Using an AI browser assistant on LinkedIn may conflict with the platform's terms on automated access | Medium | Medium | Viewing only, with no extraction or storage of profile data; method disclosed here; future studies to review the platform's terms before starting |
 | Over-reliance on AI judgement for career decisions | Medium | Medium | Decisions recorded with evidence and owned by me |
 
 ## Lessons learned
@@ -69,7 +70,7 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 **4. 데이터 최소화.**
 - 집계된 익명 숫자만 공개합니다.
 - 이 레포에는 이름, 프로필 주소, 개인 경력 정보를 저장하지 않습니다.
-- 분석에 쓴 작업 데이터는 집계가 끝난 뒤 삭제했습니다.
+- 프로필은 LinkedIn 검색 결과에서 보기만 했고, 내려받거나 저장하지 않았습니다. 집계 숫자만 기록했습니다.
 
 ### 리스크 관리표
 
@@ -77,7 +78,8 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 |---|---|---|---|
 | AI가 지원서에 경력을 지어내거나 부풀림 | 중 | 상 | 마스터 이력서를 단일 기준으로 사용, 모든 주장을 사람이 확인 |
 | 분석에서 경력을 잘못 분류해 잘못된 결론에 도달 | 중 | 중 | 한계를 문서화, 결과는 증거가 아닌 방향으로만 사용 |
-| 제3자 개인정보 노출 | 하 | 상 | 집계 결과만 공개, 작업 데이터 삭제 |
+| 제3자 개인정보 노출 | 하 | 상 | 프로필은 보기만 하고 저장하지 않음, 집계 숫자만 기록·공개 |
+| LinkedIn에서 AI 브라우저 어시스턴트를 쓰는 것이 자동화 접근에 관한 플랫폼 약관과 충돌할 수 있음 | 중 | 중 | 보기만 하고 프로필 데이터를 추출·저장하지 않음, 방법을 여기에 공개, 이후 조사는 시작 전에 플랫폼 약관을 검토 |
 | 커리어 결정에서 AI 판단에 과도하게 의존 | 중 | 중 | 결정마다 근거를 기록하고 내가 책임짐 |
 
 ### 배운 점

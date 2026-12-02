@@ -19,7 +19,7 @@ Updated as the search progresses.
 
 - [ ] Ask practitioners who moved from service desk or procurement roles into the target roles for advice
 - [ ] First LinkedIn post sharing the aggregated career pathway findings
-- [ ] Track applications, screening rate and interviews, then re-run the outcome model with real data
+- [ ] Track applications, screening rate and interviews
 - [ ] Add outcomes (interviews, offers) as they happen
 
 ## Application tracker (summary)
@@ -55,7 +55,7 @@ Updated as the search progresses.
 
 - [ ] 서비스데스크나 구매 직무에서 목표 직무로 옮긴 실무자에게 조언 구하기
 - [ ] 경력 경로 분석 결과(집계)를 공유하는 첫 LinkedIn 게시물
-- [ ] 지원 건수, 서류 통과율, 면접을 기록하고 실제 데이터로 지원 결과 모델 재실행
+- [ ] 지원 건수, 서류 통과율, 면접 기록
 - [ ] 결과(면접, 오퍼)가 나오는 대로 추가
 
 ### 지원 현황 (요약)

@@ -27,7 +27,7 @@ For each profile, the experience history was reviewed to identify:
 4. Whether **service desk or IT support** experience appeared anywhere earlier in the career.
 5. The **years from first listed role** to the target role.
 
-Profiles were reviewed with AI browser assistance. Only aggregated counts were kept. The working data was deleted once the analysis was complete.
+**How profiles were reviewed.** I ran LinkedIn searches for each role and location, viewed the public profiles that appeared in the results, and selected those that met the criteria above. An AI assistant in the browser helped read and classify job titles. Profiles were viewed, not saved: no names, profile links or individual career details were recorded, and only the aggregate counts below were kept.
 
 ## Results (Study 2, n = 120)
 
@@ -117,7 +117,7 @@ Profiles where no position clearly matched the target role type were excluded fr
 4. 그 이전 경력 어딘가에 **서비스데스크·IT 지원** 경험이 있는지
 5. **첫 직장부터** 목표 직무까지 걸린 기간
 
-프로필 검토에는 AI 브라우저 보조를 사용했습니다. 집계된 숫자만 남겼고, 분석에 쓴 작업 데이터는 분석이 끝난 뒤 삭제했습니다.
+**프로필을 검토한 방식.** 직무와 지역별로 LinkedIn 검색을 하고, 검색 결과에 나온 공개 프로필을 보면서 위 기준에 맞는 사람을 골랐습니다. 직함을 읽고 분류하는 데 브라우저의 AI 어시스턴트가 도움을 줬습니다. 프로필은 보기만 했고 저장하지 않았습니다. 이름, 프로필 주소, 개인 경력 정보는 기록하지 않았고, 아래의 집계 숫자만 남겼습니다.
 
 ### 결과 (2차 조사, 120명)
 
