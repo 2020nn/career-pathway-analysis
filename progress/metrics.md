@@ -2,7 +2,7 @@
 
 **[English](#) | [한국어](#한국어)**
 
-Updated as the search progresses.
+Final snapshot at project close (December 2026). Not updated further.
 
 ## Profile repositioning (November 2026)
 
@@ -15,22 +15,9 @@ Updated as the search progresses.
 |---|---|---|---|
 | 30 Nov 2026 | 88 | 9 | 223 |
 
-## Next steps
+## Not covered
 
-- [ ] Ask practitioners who moved from service desk or procurement roles into the target roles for advice
-- [ ] First LinkedIn post sharing the aggregated career pathway findings
-- [ ] Track applications, screening rate and interviews
-- [ ] Add outcomes (interviews, offers) as they happen
-
-## Application tracker (summary)
-
-| Month | Applications | Interviews | Offers |
-|---|---|---|---|
-| Dec 2026 | | | |
-| Jan 2027 | | | |
-| Feb 2027 | | | |
-| Mar 2027 | | | |
-| Apr 2027 | | | |
+Application outcomes (applications, interviews, offers) were not tracked in this repository.
 
 ---
 
@@ -38,7 +25,7 @@ Updated as the search progresses.
 
 # 진행 현황과 지표
 
-구직이 진행되는 대로 업데이트합니다.
+프로젝트 종료 시점(2026년 12월)의 최종 기록입니다. 더 이상 업데이트하지 않습니다.
 
 ### 프로필 재구성 (2026년 11월)
 
@@ -51,19 +38,6 @@ Updated as the search progresses.
 |---|---|---|---|
 | 2026년 11월 30일 | 88 | 9 | 223 |
 
-### 다음 단계
+### 다루지 않은 것
 
-- [ ] 서비스데스크나 구매 직무에서 목표 직무로 옮긴 실무자에게 조언 구하기
-- [ ] 경력 경로 분석 결과(집계)를 공유하는 첫 LinkedIn 게시물
-- [ ] 지원 건수, 서류 통과율, 면접 기록
-- [ ] 결과(면접, 오퍼)가 나오는 대로 추가
-
-### 지원 현황 (요약)
-
-| 월 | 지원 | 면접 | 오퍼 |
-|---|---|---|---|
-| 2026년 12월 | | | |
-| 2027년 1월 | | | |
-| 2027년 2월 | | | |
-| 2027년 3월 | | | |
-| 2027년 4월 | | | |
+지원 결과(지원 건수, 면접, 오퍼)는 이 레포에서 기록하지 않았습니다.

@@ -2,7 +2,7 @@
 
 **[English](#) | [한국어](#한국어)**
 
-> **Status:** The rules in section 1 were already in use during this project, and the problems in section 4 are real corrections I made. The compliance block (section 2), the review levels (section 3) and the rule for updating instructions (section 4) are the method I am applying from December 2026.
+> **Status:** The rules in section 1 were already in use during this project, and the problems in section 4 are real corrections I made. The compliance block (section 2), the review levels (section 3) and the rule for updating instructions (section 4) were designed at the end of the project as lessons for later work. The same thinking led to the automated checks and answer-key comparison in [SAM-software-licence-review](https://github.com/2020nn/SAM-software-licence-review).
 
 ## Why this exists
 
@@ -30,7 +30,7 @@ Standing instructions → Output with a compliance block → Human review → Fa
 | Take no external action without my approval | Applications, profile changes, messages | I own every decision |
 | Do not store third-party personal data | Research | Data minimisation ([governance](../governance/ai-use-governance.md)) |
 
-## 2. Compliance check: were the instructions applied? *(applied from December 2026)*
+## 2. Compliance check: were the instructions applied? *(lesson for later work)*
 
 An instruction can be skipped silently. So every career document ends with a short compliance block, filled in by the AI:
 
@@ -46,7 +46,7 @@ Instruction check
 
 The block is a self-report, not proof. It tells me where to look, and section 3 checks whether it is true.
 
-## 3. Human review *(review levels applied from December 2026)*
+## 3. Human review *(review levels: lesson for later work)*
 
 Review effort is matched to the risk of the output.
 
@@ -67,7 +67,7 @@ Review effort is matched to the risk of the output.
 
 ## 4. Failure log: turning problems into better instructions
 
-When a review finds a problem, I record it. From December 2026, if the same kind of problem appears twice, the related instruction is added or made stricter. The cases below are corrections already made during this project.
+When a review finds a problem, I record it. For later work: if the same kind of problem appears twice, the related instruction is added or made stricter. The cases below are corrections already made during this project.
 
 | Problem found | Rule it relates to | Fix |
 |---|---|---|
@@ -88,7 +88,7 @@ This is a small control cycle: a policy (standing instructions), an evidence ste
 
 # 고정 지시사항, 적용 확인, 사람의 검수
 
-> **상태:** 1장의 규칙은 이 프로젝트 동안 이미 사용했고, 4장의 문제들은 실제로 제가 고친 사례입니다. 적용 확인 블록(2장), 검수 수준(3장), 지시사항 수정 규칙(4장)은 2026년 12월부터 적용하는 방법입니다.
+> **상태:** 1장의 규칙은 이 프로젝트 동안 이미 사용했고, 4장의 문제들은 실제로 제가 고친 사례입니다. 적용 확인 블록(2장), 검수 수준(3장), 지시사항 수정 규칙(4장)은 프로젝트를 마치며 다음 작업을 위한 교훈으로 설계했습니다. 같은 생각이 [SAM-software-licence-review](https://github.com/2020nn/SAM-software-licence-review)의 자동 점검과 정답 대조로 이어졌습니다.
 
 ### 왜 만들었나
 
@@ -116,7 +116,7 @@ This is a small control cycle: a policy (standing instructions), an evidence ste
 | 제 승인 없이 외부 행동을 하지 않는다 | 지원, 프로필 수정, 메시지 | 모든 결정은 제가 함 |
 | 제3자의 개인정보를 저장하지 않는다 | 리서치 | 데이터 최소화 ([거버넌스](../governance/ai-use-governance.md#한국어)) |
 
-### 2. 적용 확인: 지시사항이 실제로 적용됐나? *(2026년 12월부터 적용)*
+### 2. 적용 확인: 지시사항이 실제로 적용됐나? *(다음 작업을 위한 교훈)*
 
 지시사항은 조용히 빠질 수 있습니다. 그래서 모든 경력 문서 끝에 AI가 채우는 짧은 확인 블록을 붙입니다.
 
@@ -132,7 +132,7 @@ This is a small control cycle: a policy (standing instructions), an evidence ste
 
 이 블록은 AI의 자기 보고일 뿐 증거가 아닙니다. 어디를 봐야 할지 알려줄 뿐이고, 그게 사실인지는 3단계에서 확인합니다.
 
-### 3. 사람의 검수 *(검수 수준은 2026년 12월부터 적용)*
+### 3. 사람의 검수 *(검수 수준: 다음 작업을 위한 교훈)*
 
 검수의 강도는 결과물의 위험도에 맞춥니다.
 
@@ -153,7 +153,7 @@ This is a small control cycle: a policy (standing instructions), an evidence ste
 
 ### 4. 실패 기록: 문제를 더 나은 지시사항으로
 
-검수에서 문제가 나오면 기록합니다. 2026년 12월부터는 같은 종류의 문제가 두 번 나오면 관련 지시사항을 추가하거나 더 엄격하게 고칩니다. 아래는 이 프로젝트 동안 이미 고친 사례입니다.
+검수에서 문제가 나오면 기록합니다. 다음 작업에서는 같은 종류의 문제가 두 번 나오면 관련 지시사항을 추가하거나 더 엄격하게 고칩니다. 아래는 이 프로젝트 동안 이미 고친 사례입니다.
 
 | 발견한 문제 | 관련 규칙 | 수정 |
 |---|---|---|

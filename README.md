@@ -9,7 +9,7 @@
 - **Decision:** Apply directly for step-up roles, leading with Software Asset Management and Service Management. The decision is documented in a [decision record](decisions/001-direct-step-up.md).
 - **Governance:** AI was used under documented controls: human approval, a single source of truth, a rebuttal and verification step, data minimisation and a risk register.
 
-> **Status:** In progress (started November 2026). Results and metrics are updated as the search progresses.
+> **Status:** Completed (November to December 2026). This repository is no longer updated. The methods were carried into a follow-up project, [SAM-software-licence-review](https://github.com/2020nn/SAM-software-licence-review).
 
 ### Skills this project demonstrates
 
@@ -106,7 +106,7 @@ Full detail, including the risk register, is in [AI use governance](governance/a
 ### Time saved
 
 - **Research:** reviewing and classifying 120 career histories by hand would take several days. AI assistance with classification made this much faster, and I reviewed the results myself.
-- **Applications:** each application now starts from checked content and a fixed six-step workflow, instead of a blank page. I will measure the actual time per application and screening rate from December and add them to [metrics](progress/metrics.md).
+- **Applications:** each application now starts from checked content and a fixed six-step workflow, instead of a blank page. Time per application and screening rate were not measured within this project.
 - **Avoided cost:** the bigger saving is time *not* spent on a route the data shows to be uncommon and slow.
 
 ### How much human verification was needed
