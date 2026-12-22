@@ -21,6 +21,7 @@
 | 집계 결과만 공개 | 개인정보 보호와 데이터 최소화 |
 | [단일 기준 자료로서의 마스터 이력서](progress/profile-repositioning.md#한국어) | 기록 정확성과 대사(reconciliation). 자산 대장을 정확하게 유지하는 것과 같은 습관 |
 | [한계를 문서화한 두 차례 조사](findings/method-iterations.md#한국어) | 분석력과 감사 관점: 주장을 검증하고 한계를 기록 |
+| [고정 지시사항, 적용 확인, 실패 기록](workflow/standing-instructions.md#한국어) | 통제 설계와 지속적 개선: 정책, 증거, 독립 점검, 수정 |
 
 ---
 
@@ -51,7 +52,7 @@
 | 2. 경력 경로 분석 | 두 차례 조사: 호주 전역 66명 탐색 조사, 이어서 시드니·브리즈번·멜번 120명(직무별 30명) 본 조사. 1차 조사에서 얻은 교훈으로 2차 조사를 다시 설계 | [경력 경로 분석 결과](findings/career-pathways.md#한국어), [분석 방법 개선 과정](findings/method-iterations.md#한국어) |
 | 3. 결정 | "서비스데스크 후 내부 이동"과 "바로 스텝업"을 근거로 비교 | [의사결정 기록](decisions/001-direct-step-up.md#한국어) |
 | 4. 실행 | 정확성·일관성·방향성을 검증하며 이력서·LinkedIn 재구성, LinkedIn과 동기화되는 마스터 이력서를 계속 업데이트 | [재구성 과정](progress/profile-repositioning.md#한국어), [진행 현황과 지표](progress/metrics.md#한국어) |
-| 5. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어) |
+| 5. 거버넌스 | AI 사용 방식, 사람이 결정한 지점, 개인정보 처리 원칙 정의. 반복되는 규칙을 고정 지시사항으로 만들고, 결과물마다 적용 확인과 사람의 검수 | [AI 사용 거버넌스](governance/ai-use-governance.md#한국어), [고정 지시사항과 검수](workflow/standing-instructions.md#한국어) |
 
 ## 주요 결과
 
@@ -87,6 +88,7 @@ AI(Claude)는 리서치와 초안 작성 보조로 사용했고, 이 프로젝�
 - **데이터 최소화:** 프로필은 보기만 했고 저장하지 않았습니다. 이름, 프로필 주소, 개인 경력 정보는 기록하지 않았고, 집계된 숫자만 공개합니다.
 - **검증:** AI가 만든 초안은 모두 반박·검증 단계를 거친 뒤에 사용합니다([워크플로](workflow/application-workflow.md#한국어) 참고).
 - **정직성 원칙:** AI 초안은 검증된 마스터 이력서에 있는 경력만 사용합니다. 지어내거나 부풀리지 않습니다.
+- **고정 지시사항:** 반복되는 규칙은 한 번 적어 두고 모든 세션에 적용합니다. 결과물마다 적용 확인 블록을 붙이고, 위험도에 맞춰 제가 검수합니다([고정 지시사항과 검수](workflow/standing-instructions.md#한국어) 참고).
 
 리스크 관리표를 포함한 자세한 내용은 [AI 사용 거버넌스](governance/ai-use-governance.md#한국어)에 있습니다.
 
@@ -143,6 +145,7 @@ governance/
   ai-use-governance.md        통제, 데이터 처리, 리스크 관리표
 workflow/
   application-workflow.md     AI 활용 6단계 지원서 워크플로
+  standing-instructions.md    고정 지시사항, 적용 확인, 사람의 검수, 실패 기록
 progress/
   metrics.md                  프로필·지원 지표 추이
   profile-repositioning.md    이력서·LinkedIn 재구성 전후 비교와 검증

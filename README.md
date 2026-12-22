@@ -21,6 +21,7 @@
 | Aggregate-only publication | Privacy and data minimisation |
 | [Master resume as a single source of truth](progress/profile-repositioning.md) | Record accuracy and reconciliation, the same discipline as keeping an asset register accurate |
 | [Two studies with documented limitations](findings/method-iterations.md) | Analysis and an audit mindset: test the claim, record the limits |
+| [Standing instructions, compliance check and failure log](workflow/standing-instructions.md) | Control design and continual improvement: policy, evidence, independent check, fix |
 
 ---
 
@@ -51,7 +52,7 @@ I was given a common piece of advice: *join a large organisation in a service de
 | 2. Career pathway analysis | Two studies: an exploratory sample of 66 professionals across Australia, then 120 professionals in Sydney, Brisbane and Melbourne (30 per target role). The second study was redesigned using lessons from the first | [Career pathway findings](findings/career-pathways.md), [How the method improved](findings/method-iterations.md) |
 | 3. Decision | Compared "service desk then internal move" against "direct step-up" using the evidence | [Decision record](decisions/001-direct-step-up.md) |
 | 4. Execution | Rebuilt my resume and LinkedIn profile with accuracy, consistency and direction checks, and kept a continuously updated master resume in sync with LinkedIn | [Repositioning process](progress/profile-repositioning.md), [Progress and metrics](progress/metrics.md) |
-| 5. Governance | Defined how AI was used, where humans decided, and how personal data was handled | [AI use governance](governance/ai-use-governance.md) |
+| 5. Governance | Defined how AI was used, where humans decided, and how personal data was handled. Codified recurring rules as standing instructions, with a compliance check and human review on every output | [AI use governance](governance/ai-use-governance.md), [Standing instructions and review](workflow/standing-instructions.md) |
 
 ## Key findings
 
@@ -87,6 +88,7 @@ AI (Claude) was used as a research and drafting assistant. Every decision in thi
 - **Data minimisation:** profiles were viewed, not saved. No names, profile links or individual career details were recorded, and only aggregate counts are published.
 - **Verification:** every AI-generated draft goes through a rebuttal and verification step before use (see [workflow](workflow/application-workflow.md)).
 - **Honesty constraint:** AI-drafted materials may only use experience that is in my verified master resume. Nothing is invented or inflated.
+- **Standing instructions:** recurring rules are written once and applied to every session. Each output ends with a compliance check, and I review it at a level matched to its risk (see [standing instructions and review](workflow/standing-instructions.md)).
 
 Full detail, including the risk register, is in [AI use governance](governance/ai-use-governance.md).
 
@@ -143,6 +145,7 @@ governance/
   ai-use-governance.md        Controls, data handling and risk register
 workflow/
   application-workflow.md     Six-step AI-assisted application workflow
+  standing-instructions.md    Standing instructions, compliance check, human review, failure log
 progress/
   metrics.md                  Profile and application metrics over time
   profile-repositioning.md    Resume and LinkedIn rebuild, before and after, checks

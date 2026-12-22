@@ -21,7 +21,9 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 
 **3. Verification loop.** Important outputs went through draft, rebuttal (a critical reviewer's view) and verification against facts before use. See [workflow](../workflow/application-workflow.md).
 
-**4. Data minimisation.**
+**4. Standing instructions with a compliance check.** Recurring rules are written once as standing instructions. Each output ends with a compliance block, which I verify in a human review matched to the output's risk. Repeated problems lead to stricter instructions. See [standing instructions and review](../workflow/standing-instructions.md).
+
+**5. Data minimisation.**
 - Only aggregated, anonymised counts are published.
 - No names, profile URLs or individual career details are stored in this repository.
 - Profiles were viewed in LinkedIn search results, not downloaded or saved. Only aggregate counts were recorded.
@@ -67,7 +69,9 @@ This project used an AI assistant (Claude) for research, analysis and drafting. 
 
 **3. 검증 루프.** 중요한 결과물은 초안 → 반박(까다로운 검토자의 시각) → 사실 검증을 거친 뒤에 사용했습니다. [워크플로](../workflow/application-workflow.md#한국어) 참고.
 
-**4. 데이터 최소화.**
+**4. 고정 지시사항과 적용 확인.** 반복되는 규칙은 고정 지시사항으로 한 번 적어 둡니다. 결과물마다 적용 확인 블록을 붙이고, 위험도에 맞춘 사람의 검수로 그 내용이 사실인지 확인합니다. 같은 문제가 반복되면 지시사항을 더 엄격하게 고칩니다. [고정 지시사항과 검수](../workflow/standing-instructions.md#한국어) 참고.
+
+**5. 데이터 최소화.**
 - 집계된 익명 숫자만 공개합니다.
 - 이 레포에는 이름, 프로필 주소, 개인 경력 정보를 저장하지 않습니다.
 - 프로필은 LinkedIn 검색 결과에서 보기만 했고, 내려받거나 저장하지 않았습니다. 집계 숫자만 기록했습니다.
